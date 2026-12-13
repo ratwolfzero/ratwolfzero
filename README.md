@@ -64,7 +64,7 @@ Each project offers a window into the hidden patterns and fundamental principles
 | [**Fourier Analysis**](https://github.com/ratwolfzero/FFT) | Unveiling signal content through frequency decomposition. |
 | [**Game of NIM**](https://github.com/ratwolfzero/NIM) | Mathematical game based on binary strategy. |
 | [**Golomb Fractal**](https://github.com/ratwolfzero/Golomb) | Fractal designs with Golomb rulers. |
-| [**Gumowski–Mira Map**](https://github.com/ratwolfzero/Gumowski-Mira-Map)
+| [**Gumowski–Mira Map**](https://github.com/ratwolfzero/Gumowski-Mira-Map) | A picture born from a beam problem |
 | [**Henon Map**](https://github.com/ratwolfzero/Henon) | Chaotic dynamical system. |
 | [**Hofstadter Butterfly**](https://github.com/ratwolfzero/Hofstadter_Butterfly) | A Fractal in Quantum Physics. |
 | [**Hopalong Attractor**](https://github.com/ratwolfzero/hopalong_python) | Visually intriguing attractor. |
