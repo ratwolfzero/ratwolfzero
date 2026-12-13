@@ -35,7 +35,7 @@ From the Mandelbrot Set to Fourier Analysis, Cellular Automata, and beyond, thes
 Key concepts explored in these projects:
 
 - **Fractals**: Self-similar structures in nature and mathematics, like the Mandelbrot Set.  
-- **Attractors**: Patterns in dynamic systems, such as the Lorenz and Hopalong Attractors.  
+- **Attractors**: Patterns in dynamic systems, such as the Lorenz and Hopalong Attractors and the Gumowski–Mira map. 
 - **Bifurcation & Chaos**: Small changes causing drastic shifts, seen in the Logistic Map and Feigenbaum’s constant.  
 - **Wave Dynamics & Fourier Analysis**: Oscillations, signal processing, and frequency decomposition.  
 - **Mathematical Games & Patterns**: Strategy and computation in the Game of Nim and Cellular Automata.  
@@ -64,6 +64,7 @@ Each project offers a window into the hidden patterns and fundamental principles
 | [**Fourier Analysis**](https://github.com/ratwolfzero/FFT) | Unveiling signal content through frequency decomposition. |
 | [**Game of NIM**](https://github.com/ratwolfzero/NIM) | Mathematical game based on binary strategy. |
 | [**Golomb Fractal**](https://github.com/ratwolfzero/Golomb) | Fractal designs with Golomb rulers. |
+| [**Gumowski–Mira Map**](https://github.com/ratwolfzero/Gumowski-Mira-Map)
 | [**Henon Map**](https://github.com/ratwolfzero/Henon) | Chaotic dynamical system. |
 | [**Hofstadter Butterfly**](https://github.com/ratwolfzero/Hofstadter_Butterfly) | A Fractal in Quantum Physics. |
 | [**Hopalong Attractor**](https://github.com/ratwolfzero/hopalong_python) | Visually intriguing attractor. |
@@ -85,6 +86,7 @@ Each project offers a window into the hidden patterns and fundamental principles
 
 Discover how simple rules give rise to intricate patterns, where order and randomness coexist.
 
+[![Gumowski-Mira](
 ![Hopalong_3D](basic_3D_130_02.png)
 ![Circle](circle_1.png)
 ![Hopalong_2D](basic_1.png)
