@@ -86,7 +86,7 @@ Each project offers a window into the hidden patterns and fundamental principles
 
 Discover how simple rules give rise to intricate patterns, where order and randomness coexist.
 
-[![Gumowski-Mira](
+[![Gumowski-Mira](Screenshot.png)
 ![Hopalong_3D](basic_3D_130_02.png)
 ![Circle](circle_1.png)
 ![Hopalong_2D](basic_1.png)
