@@ -67,7 +67,7 @@ Each project offers a window into the hidden patterns and fundamental principles
 | [**Gumowski–Mira Map**](https://github.com/ratwolfzero/Gumowski-Mira-Map) | A picture born from a beam problem |
 | [**Henon Map**](https://github.com/ratwolfzero/Henon) | Chaotic dynamical system. |
 | [**Hofstadter Butterfly**](https://github.com/ratwolfzero/Hofstadter_Butterfly) | A Fractal in Quantum Physics. |
-| [**Hopalong Attractor**](https://github.com/ratwolfzero/hopalong_python) | Visually intriguing attractor. |
+| [**Hopalong Map**](https://github.com/ratwolfzero/hopalong_python) | Visually intriguing attractor. |
 | [**Lorenz Attractor**](https://github.com/ratwolfzero/Lorenz) | Chaotic system that models atmospheric convection. |
 | [**Mandelbrot Set**](https://github.com/ratwolfzero/Mandelbrot) | Visualization of the famous fractal. |
 | [**Penrose Tilings**](https://github.com/ratwolfzero/Penrose) | A Recursive Journey into Aperiodic Beauty. |
